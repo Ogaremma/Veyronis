@@ -35,7 +35,7 @@
     "cast": "^1.1.0"
   },
   "resolutions": {
-    "axios": "1.20.0",
+    "axios": "1.23.0",
     "decode-uri-component": "0.5.0",
     "postcss": "8.5.23",
     "query-string": "9.5.1",
